@@ -1,0 +1,41 @@
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\appsettings.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Lab Assignment 2.staticwebassets.endpoints.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Lab Assignment 2.exe
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Lab Assignment 2.deps.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Lab Assignment 2.runtimeconfig.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Lab Assignment 2.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Lab Assignment 2.pdb
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.csproj.AssemblyReference.cache
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.AssemblyInfoInputs.cache
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.AssemblyInfo.cs
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.csproj.CoreCompileInputs.cache
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\scopedcss\bundle\Lab Assignment 2.styles.css
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assi.F3DB9253.Up2Date
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\refint\Lab Assignment 2.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.pdb
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\Lab Assignment 2.genruntimeconfig.cache
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\ref\Lab Assignment 2.dll
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\bin\Debug\net10.0\Lab Assignment 2.staticwebassets.runtime.json
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\compressed\j2g4bbtwgr-{0}-4nxv57455t-4nxv57455t.gz
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\compressed\2zzivh02mf-{0}-yfvsweunzr-yfvsweunzr.gz
+C:\Users\TheKe\source\repos\Lab Assignment 2\Lab Assignment 2\obj\Debug\net10.0\compressed\8194teqi4x-{0}-dwd17ln66y-dwd17ln66y.gz

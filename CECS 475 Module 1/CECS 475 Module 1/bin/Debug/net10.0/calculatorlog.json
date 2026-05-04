@@ -1,0 +1,10 @@
+{
+  "Operations": [
+    {
+      "Operand1": 11.0,
+      "Operand2": 22.0,
+      "Operation": "Add",
+      "Result": 33.0
+    }
+  ]
+}

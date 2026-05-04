@@ -1,0 +1,6 @@
+@Lab_Assignment_2_HostAddress = http://localhost:5001
+
+GET {{Lab_Assignment_2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

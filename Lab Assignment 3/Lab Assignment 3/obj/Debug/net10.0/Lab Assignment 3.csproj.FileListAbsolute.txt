@@ -1,0 +1,98 @@
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\appsettings.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\Lab Assignment 3.staticwebassets.runtime.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\Lab Assignment 3.staticwebassets.endpoints.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\Lab Assignment 3.exe
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\Lab Assignment 3.deps.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\Lab Assignment 3.runtimeconfig.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\Lab Assignment 3.dll
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\bin\Debug\net10.0\Lab Assignment 3.pdb
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.AssemblyInfoInputs.cache
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.AssemblyInfo.cs
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.csproj.CoreCompileInputs.cache
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.RazorAssemblyInfo.cache
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.RazorAssemblyInfo.cs
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\scopedcss\bundle\Lab Assignment 3.styles.css
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\scopedcss\projectbundle\Lab Assignment 3.bundle.scp.css
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\9clbclma2q-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\cum5sx4zpl-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\f3fvw1rarh-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\kf4cm8rbct-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\428l1xz1oo-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\z9opq80kgi-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\toh1iyrvci-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\gzyi2bnfpj-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\guqg203jju-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\7k67bb1ar2-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\jr9uq42b5w-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\2ztb34rxaf-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\6hqb6by52n-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\a31zkkayz9-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\xvzw15fww9-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\stuonyg1lf-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\xf9xno8yum-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\evttj9j66a-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\c29oopr3yz-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\xmxrc0qt0m-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\5lx3nl6xwf-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\w49xz5w4gt-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\nbpduvstyb-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\yfi1ssc9ij-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\j8q2f3nwt6-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\maej8xz9n3-{0}-06098lyss8-06098lyss8.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\c4no9r96sh-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\jyi5oml6fr-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\9ks4lj18lq-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\zq9o7vjrk2-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\tqbmkn5a6r-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\slnsyq9rz2-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\at3magjofz-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\nijttl208t-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\i9ashl836c-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\6xtqbdhrk5-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\7hkufixhe5-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\f4p5ojf0wv-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\3p0pz3654a-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\71aibk53hc-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\221z4trz25-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\plastonluk-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\kwue0qd20m-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\01d1b6xt6b-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\ekvobhst2z-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\qfmql0qnhj-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\uftxond9gg-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\k1sf9wftyp-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\1eamppjbto-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\dn1430u587-{0}-356vix0kms-356vix0kms.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\otsrs47ni4-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\i5j22sjrea-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\aqf51n4guy-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\jujb24n76s-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\3ei2gsvlmk-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\78w42vjxmb-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\xs3kjfeugc-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\vyn9h8a38r-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\4a64yrndzk-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\zq0s34ezj4-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\41fdosj0cv-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\spw3pyql0t-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\i5acbrvp4q-{0}-8oxqg5mg00-8oxqg5mg00.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\compressed\tnd5j50xb3-{0}-8oxqg5mg00-8oxqg5mg00.gz
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.dll
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\refint\Lab Assignment 3.dll
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.pdb
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\Lab Assignment 3.genruntimeconfig.cache
+C:\Users\TheKe\source\repos\Lab Assignment 3\Lab Assignment 3\obj\Debug\net10.0\ref\Lab Assignment 3.dll

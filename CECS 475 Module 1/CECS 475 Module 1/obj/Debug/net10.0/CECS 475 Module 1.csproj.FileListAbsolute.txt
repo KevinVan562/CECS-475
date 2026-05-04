@@ -1,0 +1,14 @@
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\bin\Debug\net10.0\CECS 475 Module 1.exe
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\bin\Debug\net10.0\CECS 475 Module 1.deps.json
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\bin\Debug\net10.0\CECS 475 Module 1.runtimeconfig.json
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\bin\Debug\net10.0\CECS 475 Module 1.dll
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\bin\Debug\net10.0\CECS 475 Module 1.pdb
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\CECS 475 Module 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\CECS 475 Module 1.AssemblyInfoInputs.cache
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\CECS 475 Module 1.AssemblyInfo.cs
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\CECS 475 Module 1.csproj.CoreCompileInputs.cache
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\CECS 475 Module 1.dll
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\refint\CECS 475 Module 1.dll
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\CECS 475 Module 1.pdb
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\CECS 475 Module 1.genruntimeconfig.cache
+C:\Users\TheKe\source\repos\CECS 475 Module 1\CECS 475 Module 1\obj\Debug\net10.0\ref\CECS 475 Module 1.dll
